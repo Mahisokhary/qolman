@@ -1,4 +1,4 @@
-#include <test/test.h>
+#include <test.internal.h>
 #include <qolman/qolman.internal.h>
 
 static void _handler_handle(qolman_handler_t handler, char *log) {

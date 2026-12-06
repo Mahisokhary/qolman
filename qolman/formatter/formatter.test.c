@@ -1,4 +1,4 @@
-#include <test/test.h>
+#include <test.internal.h>
 #include <qolman/qolman.internal.h>
 
 bool test_qolman_formatter_text() {
